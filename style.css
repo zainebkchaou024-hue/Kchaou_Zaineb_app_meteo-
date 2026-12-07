@@ -238,3 +238,56 @@ body.nuit {
     }
 }
 
+/* ===== AMELIORATION PETITS ECRANS ===== */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .carte {
+        width: 100%;
+        padding: 22px 15px;
+        border-radius: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #recherche {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #ville {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    #meteo h2 {
+        font-size: 22px;
+    }
+
+    #meteo h1 {
+        font-size: 38px;
+    }
+
+    .icone-meteo {
+        font-size: 65px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    footer a {
+        font-size: 12px;
+    }
+}
+
+
