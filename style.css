@@ -1,0 +1,240 @@
+
+/* ===== STYLE GENERAL ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+
+    background: linear-gradient(
+        -45deg,
+        #164e91,
+        #2196f3,
+        #36c5e8,
+        #123c69
+    );
+
+    background-size: 400% 400%;
+    animation: fond 12s ease infinite;
+    transition: background 1.5s ease;
+}
+
+/* ===== ANIMATION DU FOND ===== */
+
+@keyframes fond {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ===== CARTE PRINCIPALE ===== */
+
+.carte {
+    width: min(90%, 420px);
+    padding: 35px 25px;
+    border-radius: 25px;
+
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+    text-align: center;
+
+    animation: apparition 1s ease;
+}
+
+/* ===== APPARITION DE LA CARTE ===== */
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== TITRE ===== */
+
+h1 {
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* ===== FORMULAIRE ===== */
+
+#recherche {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#ville {
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+
+    width: 65%;
+
+    font-size: 14px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+
+    background: #ffffff;
+    color: #1769aa;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d9f1ff;
+    transform: scale(1.05);
+}
+
+/* ===== MESSAGE ===== */
+
+#message {
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+/* ===== RESULTATS METEO ===== */
+
+#meteo {
+    margin-top: 25px;
+    animation: apparition 0.8s ease;
+}
+
+#meteo h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+#meteo h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+#meteo p {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 12px;
+    border-radius: 12px;
+    margin: 10px 0;
+}
+
+/* ===== PIED DE PAGE ===== */
+
+footer {
+    margin-top: 18px;
+}
+
+footer a {
+    color: white;
+    font-size: 13px;
+}
+
+/* ===== FONDS SELON LA METEO ===== */
+
+body.soleil {
+    background: linear-gradient(-45deg, #f6a623, #ffcf56, #ff914d);
+    background-size: 400% 400%;
+}
+
+body.nuages {
+    background: linear-gradient(-45deg, #52677c, #8296a9, #354b60);
+    background-size: 400% 400%;
+}
+
+body.pluie {
+    background: linear-gradient(-45deg, #172c48, #315779, #536d88);
+    background-size: 400% 400%;
+}
+
+body.neige {
+    background: linear-gradient(-45deg, #a8d8ea, #d9efff, #769fcd);
+    background-size: 400% 400%;
+}
+
+body.nuit {
+    background: linear-gradient(-45deg, #090d2b, #202b55, #394b75);
+    background-size: 400% 400%;
+}
+
+/* ===== VERSION TELEPHONE ===== */
+
+@media (max-width: 600px) {
+
+    .carte {
+        width: 100%;
+        padding: 25px 18px;
+    }
+
+    #ville {
+        width: 65%;
+    }
+
+    #meteo h1 {
+        font-size: 40px;
+    }
+}
+
+/* ICONE METEO */
+
+.icone-meteo {
+    font-size: 75px;
+    margin: 15px 0;
+    animation: flottement 3s ease-in-out infinite;
+}
+
+.description {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* Animation de l'icone */
+
+@keyframes flottement {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
