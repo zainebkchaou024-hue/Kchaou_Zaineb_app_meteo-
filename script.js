@@ -7,13 +7,15 @@ formulaire.addEventListener("submit", async (event) => {
 
     event.preventDefault();
 
-    const ville = champ.value.trim();
+   const ville = champ.value.trim();
 
-    // Vérifier si le champ est vide
-    if (ville === "") {
-        message.textContent = "Veuillez saisir une ville !";
-        return;
-    }
+// Vérifier si le champ est vide
+if (ville === "") {
+    message.textContent = "Veuillez saisir une ville !";
+    return;
+}
+
+message.textContent = "Recherche de la météo en cours...";
 
     try {
 
